@@ -1,11 +1,19 @@
+[![Build Status](https://travis-ci.org/Violin9906/my-ime2.svg?branch=master)](https://travis-ci.org/Violin9906/my-ime2)
+![GitHub](https://img.shields.io/github/license/Violin9906/my-ime2)
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/Violin9906/my-ime2)
+![GitHub last commit](https://img.shields.io/github/last-commit/Violin9906/my-ime2)
+![GitHub issues](https://img.shields.io/github/issues-raw/Violin9906/my-ime2)
+![GitHub All Releases](https://img.shields.io/github/downloads/Violin9906/my-ime2/total)
+![GitHub stars](https://img.shields.io/github/stars/Violin9906/my-ime2)
+
 欢迎使用My-IME 2！这个项目目前还在开发中，您可以在dev分支下查看最新的进度。目前尚无可用的版本，一旦第一个可以实用的版本发布，我会第一时间放出release包，请各位耐心等待。**dev分支下的代码可能存在严重bug，不建议各位自行编译dev分支下的源代码，除非你有node相关开发经验。**
 
 ## 特性
 ### 已实现的功能
-* 单字输入
+* 连续的单字输入
 
 ### 即将实现的功能
-* 连续的单字输入
+* 更多配置选项
 * 更多双拼方案的支持
 
 ## 已知Bug
